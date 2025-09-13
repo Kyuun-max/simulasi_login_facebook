@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <div class="login-container">
+            <div class="logo">facebok</div>
+            <h2>Login ke Facebok</h2>
+            <form action="login.php" method="POST">
+    <input type="text" name="email" placeholder="Email atau Nomor Telepon" required />
+
+    <div class="password-container">
+        <input type="password" name="password" id="password" placeholder="Kata Sandi" required />
+        <button type="button" class="toggle-password" onclick="togglePassword()">
+            <!-- Mata terbuka (default) -->
+            <svg id="eye-open" xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M2.458 12C3.732 7.943 7.523 5 12 5c4.477 0 8.268 2.943 9.542 7-1.274 4.057-5.065 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/>
+            </svg>
+
+            <!-- Mata tertutup (disembunyikan dulu) -->
+            <svg id="eye-closed" xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="currentColor" style="display:none;">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M13.875 18.825A10.05 10.05 0 0112 19c-4.477 0-8.268-2.943-9.542-7a9.964 9.964 0 012.641-4.362M6.24 6.24A9.956 9.956 0 0112 5c4.477 0 8.268 2.943 9.542 7a9.965 9.965 0 01-4.21 5.042M15 12a3 3 0 01-3 3m0-6a3 3 0 013 3m-3-3L3 3"/>
+            </svg>
+        </button>
+    </div>
+
+    <button type="submit" class="btn-login">Masuk</button>
+</form>
+
+            <a href="#" class="forgot-link">Lupa akun?</a>
+            <div class="divider"><span>atau</span></div>
+            <button class="btn-create-account">Buat akun baru</button>
+        </div>
+    </main>
+    
+    <footer>
+        <div class="languages">
+            <a href="#">Bahasa Indonesia</a>
+            <a href="#">English (UK)</a>
+            <a href="#">Basa Jawa</a>
+            <a href="#">Bahasa Melayu</a>
+            <a href="#">日本語</a>
+            <a href="#">العربية</a>
+            <a href="#">Français (France)</a>
+            <a href="#">Español</a>
+            <a href="#">한국어</a>
+            <a href="#">Português (Brasil)</a>
+            <a href="#">Deutsch</a>
+            <a href="#">+</a>
+        </div>
+
+        <div class="copyright">
+            Meta © 2025
+        </div>
+    </footer>
+    
+    <script>
+function togglePassword() {
+    const passwordInput = document.getElementById("password");
+    const eyeOpen = document.getElementById("eye-open");
+    const eyeClosed = document.getElementById("eye-closed");
+
+    if (passwordInput.type === "password") {
+        passwordInput.type = "text";
+        eyeOpen.style.display = "none";
+        eyeClosed.style.display = "inline";
+    } else {
+        passwordInput.type = "password";
+        eyeOpen.style.display = "inline";
+        eyeClosed.style.display = "none";
+    }
+}
+</script>
+
+</body>
+</html>
